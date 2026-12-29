@@ -28,8 +28,7 @@ Always testing ideas, always learning something new.
 ---
 
 ## 📫 Contact
-- 📧 Mail: Nobody-OSdev@proton.me  
-- 🎧 Discord: xxnxckxx  
+- 📧 Mail: Nobody-OSdev@proton.me   
 
 ---
 
